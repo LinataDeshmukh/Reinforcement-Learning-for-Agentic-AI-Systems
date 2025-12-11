@@ -1,0 +1,512 @@
+[
+  {
+    "id": "q1",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "What is Power BI primarily used for?",
+    "options": [
+      "Creating websites",
+      "Data visualization and business intelligence",
+      "Software development",
+      "Photo editing"
+    ],
+    "answer": "Data visualization and business intelligence",
+    "hint": "Think about a tool that helps in making data understandable through visuals.",
+    "explanation": "Power BI is a business analytics tool by Microsoft that provides interactive visualizations and business intelligence capabilities with an interface simple enough for end users to create their own reports and dashboards.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q2",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "Which component of Power BI is used to create reports and visualizations?",
+    "options": [
+      "Power BI Desktop",
+      "Power BI Service",
+      "Power BI Mobile",
+      "Power BI Gateway"
+    ],
+    "answer": "Power BI Desktop",
+    "hint": "Think of the application you install on your desktop to design reports.",
+    "explanation": "Power BI Desktop is the application used for creating reports and visualizations, which can then be published to the Power BI Service.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q3",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "In Power BI, what is a 'dashboard'?",
+    "options": [
+      "A collection of tools for data cleaning",
+      "A screen for coding reports",
+      "A single-page interface displaying visualizations",
+      "A feature for scheduling data refresh"
+    ],
+    "answer": "A single-page interface displaying visualizations",
+    "hint": "It's like a summary page where you can see different data insights at a glance.",
+    "explanation": "A dashboard in Power BI is a single-page, often called a canvas, that uses visualizations to tell a story. Because it's limited to one page, a well-designed dashboard contains only the most important elements of that story.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q4",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "Which of the following is NOT a feature of Power BI?",
+    "options": [
+      "Real-time data streaming",
+      "Interactive dashboards",
+      "Data modeling",
+      "Video editing"
+    ],
+    "answer": "Video editing",
+    "hint": "Think about Power BI's focus on data and business intelligence, not multimedia.",
+    "explanation": "Power BI is a data analytics tool focused on data visualization and business intelligence. It does not include capabilities for editing videos.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q5",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "What is the primary purpose of Power BI Service?",
+    "options": [
+      "To design data models",
+      "To publish and share reports and dashboards",
+      "To edit desktop reports",
+      "To create mobile applications"
+    ],
+    "answer": "To publish and share reports and dashboards",
+    "hint": "Think about what you do with reports after creating them in Power BI Desktop.",
+    "explanation": "Power BI Service is the online part of Power BI where users can publish, share, and collaborate on reports and dashboards created in Power BI Desktop.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q6",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "Which language is used in Power BI to create custom calculations?",
+    "options": [
+      "Python",
+      "JavaScript",
+      "DAX",
+      "SQL"
+    ],
+    "answer": "DAX",
+    "hint": "It's a formula language specifically designed for data analysis in Power BI.",
+    "explanation": "DAX, or Data Analysis Expressions, is a formula language used in Power BI to create custom calculations and expressions for data analysis.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q7",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "What is a 'report' in Power BI?",
+    "options": [
+      "A live presentation tool",
+      "A collection of visualizations across multiple pages",
+      "A data storage solution",
+      "A tool for video conferencing"
+    ],
+    "answer": "A collection of visualizations across multiple pages",
+    "hint": "Unlike a dashboard, a report can have many pages.",
+    "explanation": "A report in Power BI is a collection of visualizations that appear together on one or more pages. Reports can be built using Power BI Desktop and then published to Power BI Service.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q8",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "Which feature in Power BI allows automatic data refresh?",
+    "options": [
+      "Data Gateway",
+      "Power Query",
+      "Q&A",
+      "Dashboard"
+    ],
+    "answer": "Data Gateway",
+    "hint": "It's a bridge connecting the Power BI service to on-premises data sources for scheduled refresh.",
+    "explanation": "The Power BI Data Gateway is used to connect the Power BI service with on-premises data sources to schedule automatic data refresh and keep the data up-to-date.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q9",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "What is the primary role of Power Query in Power BI?",
+    "options": [
+      "To create visualizations",
+      "To clean and transform data",
+      "To edit dashboards",
+      "To conduct data streaming"
+    ],
+    "answer": "To clean and transform data",
+    "hint": "It's the first step in preparing raw data for analysis.",
+    "explanation": "Power Query is a data connection technology that enables you to discover, connect, combine, and refine data across a wide variety of sources to meet your analysis needs.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q10",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 1,
+    "difficulty_label": "easy",
+    "question": "Which component of Power BI is used for viewing reports on mobile devices?",
+    "options": [
+      "Power BI Desktop",
+      "Power BI Mobile",
+      "Power BI Service",
+      "Power BI Gateway"
+    ],
+    "answer": "Power BI Mobile",
+    "hint": "Think about what you use on a smartphone or tablet.",
+    "explanation": "Power BI Mobile is the application designed for viewing and interacting with Power BI reports and dashboards on mobile devices.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q11",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "What is the primary function of the Power Query Editor in Power BI?",
+    "options": [
+      "To create visualizations",
+      "To transform and clean data",
+      "To manage user access",
+      "To deploy reports"
+    ],
+    "answer": "To transform and clean data",
+    "hint": "Think about the initial steps you take before analyzing data.",
+    "explanation": "The Power Query Editor is used to transform and clean data before it is used in visualizations or reports.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q12",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "Which feature in Power BI allows you to create relationships between different tables?",
+    "options": [
+      "Data View",
+      "Relationship View",
+      "Report View",
+      "Dashboard View"
+    ],
+    "answer": "Relationship View",
+    "hint": "Consider what you need to connect tables together.",
+    "explanation": "The Relationship View in Power BI enables users to establish relationships between different tables, facilitating complex data analysis.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q13",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "What does DAX stand for in Power BI?",
+    "options": [
+      "Data Analysis Expressions",
+      "Dynamic Analytical eXpressions",
+      "Data Aggregation eXpressions",
+      "Data Attribute eXplorer"
+    ],
+    "answer": "Data Analysis Expressions",
+    "hint": "Think of the language used for calculations in Power BI.",
+    "explanation": "DAX stands for Data Analysis Expressions, and it is a formula language used for data modeling and reporting in Power BI.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q14",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "Which of the following is NOT a type of join available in Power BI?",
+    "options": [
+      "Inner Join",
+      "Outer Join",
+      "Left Join",
+      "Full Join"
+    ],
+    "answer": "Outer Join",
+    "hint": "Consider the standard types of joins you know.",
+    "explanation": "Power BI supports Inner Join, Left Join, and Full Join, but there is no specific 'Outer Join'; rather, Outer Joins are typically categorized into Left, Right, and Full joins.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q15",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "Which visual in Power BI is best suited for showing trends over time?",
+    "options": [
+      "Pie Chart",
+      "Line Chart",
+      "Bar Chart",
+      "Scatter Plot"
+    ],
+    "answer": "Line Chart",
+    "hint": "Think about which visual can effectively show progression or changes.",
+    "explanation": "Line Charts are ideal for displaying data trends over time, as they show data points connected by lines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q16",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "What is the purpose of the 'Drillthrough' feature in Power BI?",
+    "options": [
+      "To create calculated columns",
+      "To filter data in a visual",
+      "To navigate to a detailed report page",
+      "To export data to Excel"
+    ],
+    "answer": "To navigate to a detailed report page",
+    "hint": "Consider how you might access more detailed information from a visual.",
+    "explanation": "The 'Drillthrough' feature in Power BI allows users to click on a data point in a report to navigate to a more detailed report page, providing deeper insights.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q17",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "Which function in DAX is used to calculate the sum of a column?",
+    "options": [
+      "SUMX",
+      "SUM",
+      "AGGREGATE",
+      "TOTAL"
+    ],
+    "answer": "SUM",
+    "hint": "Think about the most straightforward way to add up values.",
+    "explanation": "The SUM function in DAX is used to calculate the total sum of values in a column.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q18",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "What is the use of the 'Bookmarks' feature in Power BI?",
+    "options": [
+      "To save a filtered state of a report",
+      "To export a report",
+      "To connect data sources",
+      "To share a dashboard"
+    ],
+    "answer": "To save a filtered state of a report",
+    "hint": "Think about saving a specific view of your data.",
+    "explanation": "The 'Bookmarks' feature in Power BI allows users to save specific states of a report page, including filters and slicers, which can be revisited or shared.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q19",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "Which Power BI feature allows users to interactively filter data in a report?",
+    "options": [
+      "Slicers",
+      "Tables",
+      "Charts",
+      "Dashboards"
+    ],
+    "answer": "Slicers",
+    "hint": "Consider the tools that let you dynamically segment or filter data.",
+    "explanation": "Slicers in Power BI are visual tools that allow users to filter data interactively within reports.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q20",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 2,
+    "difficulty_label": "medium",
+    "question": "In Power BI, what is the main purpose of the 'Power BI Service'?",
+    "options": [
+      "To design data models",
+      "To create dashboards and share reports",
+      "To build visualizations",
+      "To clean data"
+    ],
+    "answer": "To create dashboards and share reports",
+    "hint": "Think about the collaborative and sharing aspect of Power BI.",
+    "explanation": "The 'Power BI Service' is an online service that allows users to create dashboards and share reports, facilitating collaboration and data sharing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q21",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "Which DAX function in Power BI is used to calculate a rolling average over a specific number of periods?",
+    "options": [
+      "AVERAGEX",
+      "CALCULATE",
+      "SUMMARIZE",
+      "AVERAGE"
+    ],
+    "answer": "AVERAGEX",
+    "hint": "Consider which function allows iteration over a table to perform calculations.",
+    "explanation": "AVERAGEX is a DAX function that evaluates an expression for each row of a table and returns the average. It is used to compute the rolling average by iterating over a specified number of periods.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q22",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "In Power BI, what role does the 'Edit Interactions' feature play in report development?",
+    "options": [
+      "It allows editing of shared datasets.",
+      "It customizes how visuals interact with each other.",
+      "It modifies data source connections.",
+      "It changes the report layout."
+    ],
+    "answer": "It customizes how visuals interact with each other.",
+    "hint": "This feature is about managing interactions, not editing datasets or layouts.",
+    "explanation": "'Edit Interactions' in Power BI is used to define how selecting components of one visual affects others. This customization helps control data visualization and analysis flow in reports.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q23",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "Which feature in Power BI allows data analysts to perform time intelligence by creating a date table automatically?",
+    "options": [
+      "Quick Measure",
+      "Auto Date/Time",
+      "Calculated Column",
+      "Dataflow"
+    ],
+    "answer": "Auto Date/Time",
+    "hint": "Think of a feature that automates a fundamental aspect of time-based analysis.",
+    "explanation": "The 'Auto Date/Time' feature in Power BI automatically creates a hidden date table for each date field in your data model, allowing analysts to perform time intelligence functions without manually creating a date table.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q24",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "How can you optimize Power BI reports when dealing with large datasets?",
+    "options": [
+      "Use DirectQuery mode.",
+      "Increase the report refresh rate.",
+      "Add more visuals to the report.",
+      "Use larger datasets for more detailed analysis."
+    ],
+    "answer": "Use DirectQuery mode.",
+    "hint": "Consider a method that avoids importing data into Power BI by querying it directly.",
+    "explanation": "Using DirectQuery mode allows Power BI to query the database directly, reducing the need to load large datasets into memory. This can improve performance and ensure up-to-date data without the overhead of data imports.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q25",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "What is the primary benefit of using 'Incremental Refresh' in Power BI?",
+    "options": [
+      "It reduces the size of the report file.",
+      "It allows reports to be refreshed more frequently.",
+      "It speeds up the refresh process by only processing recent data changes.",
+      "It enables the use of more complex DAX expressions."
+    ],
+    "answer": "It speeds up the refresh process by only processing recent data changes.",
+    "hint": "This feature is about improving refresh efficiency by focusing on data changes.",
+    "explanation": "Incremental Refresh is a feature that optimizes data refresh times by only updating the parts of the dataset that have changed, rather than reprocessing the entire dataset. This is particularly beneficial for large datasets with periodic updates.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q26",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "Which DAX function would you use to calculate the year-to-date total sales in Power BI?",
+    "options": [
+      "TOTALYTD",
+      "SUMX",
+      "YEARFRAC",
+      "SALESYTD"
+    ],
+    "answer": "TOTALYTD",
+    "hint": "The function name suggests its purpose related to time.",
+    "explanation": "TOTALYTD is a DAX function used to calculate the year-to-date total for a measure. It considers dates up to the selected date and sums the values for that period, making it ideal for calculating cumulative totals over a specific timeframe.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q27",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "In Power BI, what is the purpose of using 'Calculated Tables'?",
+    "options": [
+      "To perform operations on existing tables.",
+      "To create new tables based on DAX expressions.",
+      "To join multiple tables into one.",
+      "To visualize data in a chart."
+    ],
+    "answer": "To create new tables based on DAX expressions.",
+    "hint": "Calculated Tables are not about visualization, but about data manipulation.",
+    "explanation": "Calculated Tables in Power BI are used to create new tables from existing data using DAX expressions. They allow you to reshape data models by defining table structures directly within Power BI.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q28",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "Which visual in Power BI is best suited for displaying a hierarchy of data with drill-down capabilities?",
+    "options": [
+      "TreeMap",
+      "Table",
+      "Pie Chart",
+      "Line Chart"
+    ],
+    "answer": "TreeMap",
+    "hint": "Think of a visual that represents data in a nested structure.",
+    "explanation": "TreeMap is a type of visual in Power BI that displays data as a set of nested rectangles, representing a hierarchy. It allows users to drill down into different levels of data, making it ideal for visualizing hierarchical structures.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q29",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "What is the primary function of the 'Query Editor' in Power BI?",
+    "options": [
+      "To create complex data models.",
+      "To import and transform data before loading into the model.",
+      "To design interactive dashboards.",
+      "To write DAX expressions."
+    ],
+    "answer": "To import and transform data before loading into the model.",
+    "hint": "This tool is crucial for data preparation and transformation.",
+    "explanation": "The Query Editor in Power BI is used to connect to data sources, clean, and transform data before it is loaded into the data model. It is an essential step in ensuring data is in the correct format for analysis and reporting.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q30",
+    "topic": "data analytics in power bi",
+    "difficulty_level": 3,
+    "difficulty_label": "hard",
+    "question": "Which Power BI feature allows you to see how your report will look and behave on different devices?",
+    "options": [
+      "Page View",
+      "Mobile Layout",
+      "Dashboard Settings",
+      "Visualization Pane"
+    ],
+    "answer": "Mobile Layout",
+    "hint": "This feature focuses on adapting reports for smaller screens.",
+    "explanation": "Mobile Layout in Power BI is a feature that lets you design and preview how reports will appear on mobile devices. It allows you to rearrange and resize visuals to ensure optimal viewing and interaction on different screen sizes.",
+    "difficulty": "hard"
+  }
+]
